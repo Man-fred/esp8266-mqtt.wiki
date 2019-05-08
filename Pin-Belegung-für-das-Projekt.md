@@ -1,5 +1,4 @@
-# Pin-Belegung für das Projekt
-## Wedos mini R2
+# Wedos mini R2
  - I2C Scanner
    - D1 (5)= SCL
    - D2 (4)= SDA
@@ -16,7 +15,7 @@
    - D6 (12)
  - mögliche Schaltausgänge
 
-## NodeMcu V0.9
+# NodeMcu V0.9
  - I2C Scanner
    - D1 (5)= SCL
    - D2 (4)= SDA
@@ -31,7 +30,7 @@
  - Reed-Kontakt 2 fuer Alarmanlage
    - D6
 
-## ESP8266 allgemein
+# ESP8266 allgemein
  - Pin 9 and 11 (allgemein GPIO6-GPIO11) These may be used as IO if flash chip works in DIO mode (as opposed to QIO, which is the default one). [1](http://arduino.esp8266.com/Arduino/versions/2.0.0/doc/reference.html)
  - on boot: GPIO15 down, GPIO0 up, GPIO2 It is considered safer to pull it high with a resistor on boot [2](https://www.esp8266.com/wiki/doku.php?id=esp8266_gpio_pin_allocations#pin_functions)
  - analogRead(A0). Input voltage range is 0 — 1.0V. [1](http://arduino.esp8266.com/Arduino/versions/2.0.0/doc/reference.html)
