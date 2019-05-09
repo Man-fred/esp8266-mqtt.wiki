@@ -9,11 +9,12 @@
  - Schaltausgang S2 - S4, zur Zeit überlagert mit BUILDIN_LED
    - D0 (16) Sollte nur als Ausgang genutzt werden, als Eingang verdrahtet als Sleep 
    - D5 (14)
-   - D8 (15) Down bei Boot, kann im Sketch geschaltet werden
+   - D6 (12) nur falls Reed2 deaktiviert, ist der PIN als Ausgang verfügbar
  - Reed-Kontakt 1 - 2 fuer Alarmanlage
    - D7 (13)
    - D6 (12)
- - mögliche Schaltausgänge
+ - Probleme
+   - D8 (15) Down bei Boot, kann im Sketch eigentlich geschaltet werden, führt aber mit einem Relaisboard zum Sleep
 
 # NodeMcu V0.9
  - I2C Scanner
